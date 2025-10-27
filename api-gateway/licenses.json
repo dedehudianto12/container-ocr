@@ -1,0 +1,16 @@
+[
+  {
+    "client_id": "forklift_001",
+    "api_key": "123456789",
+    "license_type": "enterprise",
+    "expires_at": "2026-12-31T23:59:59Z",
+    "is_active": true
+  },
+  {
+    "client_id": "demo_client",
+    "api_key": "demo123",
+    "license_type": "trial",
+    "expires_at": "2025-12-31T23:59:59Z",
+    "is_active": true
+  }
+]

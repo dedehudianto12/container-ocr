@@ -1,0 +1,9 @@
+# Python bytecode files
+__pycache__/
+
+# Compiled objects (.pyc)
+*.pyc
+
+# Optional: To ignore common virtual environment folders
+venv/
+.venv/
