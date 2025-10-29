@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  api_gateway:
+    build: ./api_gateway
+    ports:
+      - "8000:8000"
+    depends_on:
+      - model_server
+
+  model_server:
+    build: ./model_server
+    ports:
+      - "8001:8001"

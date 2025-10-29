@@ -1,0 +1,68 @@
+# PyTorch with CUDA 11.8 support for RTX 3070
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+
+# PaddlePaddle with GPU support
+paddlepaddle-gpu==2.6.2
+paddleocr==2.8.1  # Changed from 3.2.0
+paddlex==3.0.0b1  # Changed from 3.2.1
+
+# Computer Vision
+opencv-python==4.12.0.88
+pillow==11.1.0
+pytesseract==0.3.13
+ultralytics==8.3.204
+ultralytics-thop==2.0.17
+
+# Scientific Computing
+numpy==2.2.2
+pandas==2.2.3
+scikit-learn==1.7.2
+scipy==1.16.2
+
+# Image Processing
+pypdfium2==4.30.0
+tifffile==2025.9.30
+imagesize==1.4.1
+
+# Utilities
+tqdm==4.67.1
+pyyaml==6.0.2
+requests==2.32.3
+certifi==2024.12.14
+urllib3==2.3.0
+charset-normalizer==3.4.1
+idna==3.10
+
+# Data Validation
+pydantic==2.10.6
+pydantic_core==2.27.2
+
+# OCR/Text Processing
+python-bidi==0.6.6
+pyclipper==1.3.0.post6
+shapely==2.1.2
+
+# Model Management
+huggingface-hub==0.35.3
+safetensors==0.6.2
+
+# Configuration
+python-dotenv==1.0.0
+
+# Async Support
+httpx==0.28.1
+httpcore==1.0.7
+h11==0.14.0
+anyio==4.8.0
+sniffio==1.3.1
+
+# Miscellaneous
+colorlog==6.9.0
+click==8.3.0
+filelock==3.19.1
+fsspec==2025.9.0
+packaging==24.2
+typing_extensions==4.12.2
